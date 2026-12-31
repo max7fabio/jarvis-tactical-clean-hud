@@ -1,8 +1,49 @@
 # JARVIS // Tactical Clean HUD v3.5.1
 
+[![CI](https://github.com/max7fabio/jarvis-tactical-clean-hud/actions/workflows/ci.yml/badge.svg)](https://github.com/max7fabio/jarvis-tactical-clean-hud/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/max7fabio/jarvis-tactical-clean-hud?color=00E5FF)](https://github.com/max7fabio/jarvis-tactical-clean-hud/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-00FF88.svg)](LICENSE)
+
 **© 2026–2027 MaxFabio Baére** · **License:** [MIT (Open-Core)](LICENSE) · **Languages:** English & Português (BR)
 
 A clean-room, open-core tactical desktop AI assistant for Windows. Runs effortlessly on lightweight PCs using the **free Google Gemini API** (0 MB VRAM) or scales up to local GPUs via **Ollama** and optional custom voice cloning.
+
+---
+
+## Screenshots / Prévia do HUD
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7008729f-ede9-4804-9f22-09988cc36278" alt="JARVIS Tactical Clean HUD v3.5.1 — Main Interface" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/258fc791-7972-4203-9228-3f12f5aaec8f" alt="JARVIS Tactical Clean HUD — View 2" width="100%" /></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/1f46bb37-fd65-429c-900b-90561a327ad6" alt="JARVIS Tactical Clean HUD — View 3" width="100%" /></td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>📸 View all 9 panels, drawers &amp; modal previews / Ver todos os painéis e menus</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td align="center"><img src="https://github.com/user-attachments/assets/a69f7c51-cd6a-4dcb-aa55-7f2265fe3ef2" alt="Side Drawer 1" height="360" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/19cff2b5-52fa-4000-b0d8-f7edbac2ed2d" alt="Side Drawer 2" height="360" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/ec4451ea-eb35-4635-9f4d-b9562d955db8" alt="Side Drawer 3" height="360" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/dbe31184-b4ba-4f0e-a3dc-66a102d4e1c5" alt="Side Drawer 4" height="360" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/8362a9ad-47dc-471d-b854-0c1aa5514fd9" alt="Side Drawer 5" height="360" /></td>
+    </tr>
+  </table>
+  <table>
+    <tr>
+      <td align="center"><img src="https://github.com/user-attachments/assets/d32fad82-c426-4b60-b81a-26d4c194606b" alt="Modal Preview" height="220" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/d17767ab-0e30-4d0c-b86f-3152e10fd251" alt="UI Detail 1" height="160" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/23888df3-b2bb-42ce-bd2b-fbf6ab005fc1" alt="UI Detail 2" height="220" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/67a3c954-8eda-4e62-9080-da13984f2b13" alt="UI Detail 3" height="220" /></td>
+    </tr>
+  </table>
+</details>
 
 ---
 
