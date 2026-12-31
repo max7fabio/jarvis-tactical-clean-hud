@@ -47,6 +47,8 @@ A clean-room, open-core tactical desktop AI assistant for Windows. Runs effortle
 
 ### 3D CAD & Engineering Showcase (SolidCraft · Aerospace & Furniture)
 
+> *Illustrative showcase models generated via **Antigravity / OpenCode** connected to **JARVIS** + SolidCraft. / Modelos meramente ilustrativos gerados via **Antigravity / OpenCode** conectado ao **JARVIS** + SolidCraft.*
+
 <p align="center">
   <img src="docs/images/cad/solidcraft_dining_table_set.jpg" alt="SolidCraft 3D CAD — Square Glass Dining Table &amp; Chairs Assembly" width="100%" />
 </p>
@@ -66,6 +68,10 @@ A clean-room, open-core tactical desktop AI assistant for Windows. Runs effortle
 Grab **`Setup_JarvisTacticalClean_v3.5.1.exe`** (~58.5 MB) from [GitHub Releases](https://github.com/max7fabio/jarvis-tactical-clean-hud/releases).
 
 > **Note on Windows SmartScreen:** Because this is a free community MIT build without an annual code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info → Run anyway** only when downloading directly from the official GitHub Releases page and verify the SHA-256 checksum listed in the release notes.
+
+> **Note on 3D CAD Automation (Antigravity / OpenCode):** Complex 3D CAD drawing and modeling workflows (such as the SolidCraft dining table and aircraft galley models shown above) require **Antigravity** or **OpenCode** connected to **JARVIS** alongside your installed CAD software (SolidCraft, CATIA V5, AutoCAD, CADCraft, or Blender). All 3D CAD showcase drawings — including the aircraft galley assemblies — are **strictly illustrative / conceptual demonstrations** and not certified manufacturing blueprints.
+>
+> **Nota sobre Automação 3D CAD (Antigravity / OpenCode):** Os fluxos de desenho e modelagem 3D CAD complexos (como a mesa no SolidCraft e os *galleys* aeronáuticos exibidos acima) precisam do **Antigravity** ou **OpenCode** conectado ao **JARVIS**, além do software CAD instalado. Os desenhos exibidos — incluindo o *galley* aeronáutico — são **meramente ilustrativos**, feitos para demonstrar o fluxo de automação assistida por IA.
 
 ---
 
@@ -126,4 +132,4 @@ powershell -ExecutionPolicy Bypass -File .\packaging\build_exe.ps1
 ---
 
 ### Resumo em Português (BR)
-**JARVIS // Tactical Clean HUD v3.5.1** é um assistente pessoal desktop em licença **MIT (Open-Core)**, 100% bilíngue (**Português do Brasil e Inglês**), com integração nativa a múltiplos vaults do **Obsidian** (`.md`, `[[wikilinks]]`, `#tags`), importação de históricos **Gemini / ChatGPT** e **Grafo 3D Orbital / Neural** em WebGL. Baixe o instalador `Setup_JarvisTacticalClean_v3.5.1.exe` na aba *Releases*, informe sua chave gratuita do Google Gemini (0 MB de VRAM) ou instale IA local via Ollama conforme seu hardware. Todas as chaves ficam salvas somente localmente em `config/local_secrets.json`.
+**JARVIS // Tactical Clean HUD v3.5.1** é um assistente pessoal desktop em licença **MIT (Open-Core)**, 100% bilíngue (**Português do Brasil e Inglês**), com integração nativa a múltiplos vaults do **Obsidian** (`.md`, `[[wikilinks]]`, `#tags`), importação de históricos **Gemini / ChatGPT** e **Grafo 3D Orbital / Neural** em WebGL. Baixe o instalador `Setup_JarvisTacticalClean_v3.5.1.exe` na aba *Releases*, informe sua chave gratuita do Google Gemini (0 MB de VRAM) ou instale IA local via Ollama conforme seu hardware. Todas as chaves ficam salvas somente localmente em `config/local_secrets.json`. Os fluxos de desenho e automação 3D CAD exigem **Antigravity** ou **OpenCode** conectado ao **JARVIS** (além do software CAD instalado), e os desenhos exibidos na vitrine — incluindo o *galley* aeronáutico — são meramente ilustrativos.
