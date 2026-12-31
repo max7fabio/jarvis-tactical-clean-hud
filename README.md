@@ -45,6 +45,20 @@ A clean-room, open-core tactical desktop AI assistant for Windows. Runs effortle
   </table>
 </details>
 
+### 3D CAD & Engineering Showcase (SolidCraft · Aerospace & Furniture)
+
+<p align="center">
+  <img src="docs/images/cad/solidcraft_dining_table_set.jpg" alt="SolidCraft 3D CAD — Square Glass Dining Table &amp; Chairs Assembly" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/cad/galley_fuselage_curve.jpg" alt="Aircraft Galley CAD — Fuselage-Contoured Honeycomb Assembly" width="100%" /></td>
+    <td align="center" width="33%"><img src="docs/images/cad/galley_open_trolley.jpg" alt="Aircraft Galley CAD — Open Honeycomb Door &amp; Trolley Bay" width="100%" /></td>
+    <td align="center" width="33%"><img src="docs/images/cad/galley_nomex_render.jpg" alt="Aircraft Galley CAD — Nomex Honeycomb Render &amp; Latches" width="100%" /></td>
+  </tr>
+</table>
+
 ---
 
 ## Download (Windows Installer)
