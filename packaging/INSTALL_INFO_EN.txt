@@ -1,0 +1,17 @@
+JARVIS Tactical Clean HUD v3.5.1 — Installation Information
+========================================================
+
+Thank you for installing JARVIS Tactical Clean HUD (public Open-Core edition, MIT License).
+
+What is included:
+  • Isolated native desktop app (WebView2 / Edge fallback without account sync)
+  • 12 standard voices (8 Gemini online + 4 local/basic) with PT-BR / English UI
+  • Local AI (Ollama) starts empty and optional — choose models based on your hardware
+  • 4-layer YouTube automation and separate System vs. Browser volume mixer
+  • Video analysis with clickable timeline, Safe Lessons, and 3D Obsidian Graph
+
+Privacy:
+  • Your API keys stay EXCLUSIVELY on your PC (config\local_secrets.json).
+  • No personal avatars or private audio files are bundled in this public edition.
+
+© 2027 MaxFabio Baére · License: MIT

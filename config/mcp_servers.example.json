@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "windows-mcp": {
+      "command": "uvx",
+      "args": ["windows-mcp", "serve", "--transport", "stdio"],
+      "env": {"WINDOWS_MCP_MAX_TREE_ELEMENTS": "1200"},
+      "enabled": true,
+      "domain": "desktop",
+      "license": "MIT",
+      "description": "CursorTouch Windows-MCP — controle nativo UIA (mouse, teclado, janelas, atalhos e apps Windows)."
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser",
+        "chrome",
+        "--user-data-dir",
+        "{USER_DATA_DIR}/playwright_profile"
+      ],
+      "enabled": true,
+      "domain": "browser",
+      "license": "Apache-2.0",
+      "description": "Microsoft Playwright MCP — controle deterministico de navegador via Accessibility Tree/DOM."
+    }
+  }
+}

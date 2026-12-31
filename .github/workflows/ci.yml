@@ -1,0 +1,42 @@
+name: CI — Audit, Syntax & Smoke Tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install optional test deps
+        run: python -m pip install --upgrade pip && pip install pillow numpy soundfile av yt-dlp pycaw comtypes qrcode python-docx openpyxl python-pptx
+      - name: Verify No Private Assets Tracked
+        shell: pwsh
+        run: |
+          $files = git ls-files
+          $bad = $files | Where-Object { $_ -match '(?i)dani|local_secrets\.json|^config/config\.json$|^avatar/|^dist/|^build/' }
+          if ($bad) { Write-Error "Private/non-redistributable files tracked: $($bad -join ', ')"; exit 1 }
+          Write-Host "Clean tracked files check passed ($($files.Count) files)."
+      - name: Run Open-Source Cleanliness Audit
+        run: python scripts/audit_oss_clean.py
+      - name: Check JS Syntax
+        shell: pwsh
+        run: |
+          node --check web/assets/i18n.js
+          node --check web/assets/warp_meshes.js
+          node --check web/assets/voice_live_engine.js
+          node --check web/assets/obsidian_graph3d.js
+          node --check web/assets/music_score_player.js
+          node --check web/assets/hud_sfx.js
+          python -c "import re, subprocess, tempfile, pathlib; h=pathlib.Path('web/index.html').read_text(encoding='utf-8'); scripts=[m.group(2) for m in re.finditer(r'<script([^>]*)>([\s\S]*?)</script>', h, re.I) if 'src=' not in m.group(1).lower() and 'importmap' not in m.group(1).lower() and m.group(2).strip()]; [subprocess.run(['node','--check',str(p)], check=True) for i,s in enumerate(scripts) for p in [pathlib.Path(tempfile.gettempdir())/f'jt_ci_{i}.js'] if (p.write_text(s, encoding='utf-8') or True)]; print(f'Inline scripts OK: {len(scripts)}')"
+      - name: Run Smoke & Intent Tests
+        run: python -m unittest tests.test_hud_smoke tests.test_intent_and_echo -v

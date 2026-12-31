@@ -1,0 +1,16 @@
+# Core server runs on Python 3.10+ standard library!
+# Optional packages for enhanced neural voice, desktop window, media senses, Office docs, QR & packaging:
+edge-tts>=6.1.12
+psutil>=5.9.8
+pywebview>=5.3
+pycaw>=20240210
+pillow>=10.4.0
+numpy>=1.26.0
+av>=12.0.0
+soundfile>=0.12.1
+yt-dlp>=2024.10.0
+qrcode>=7.4
+python-docx>=1.1
+openpyxl>=3.1
+python-pptx>=1.0
+pyinstaller>=6.10.0

@@ -1,0 +1,48 @@
+# Local secrets & user configuration (NEVER commit!)
+.env
+.env.*
+config/local_secrets.json
+config/config.local.json
+config/config.json
+config/plugins_state.json
+config/brain_routing.json
+config/antigravity_live_job.json
+config/solidcraft_live_stage.json
+config/active_cad_context.json
+config/active_software_context.json
+config/permissions.json
+config/contacts.json
+config/clipboard_history.json
+config/notes_reminders.json
+config/mcp_servers.json
+
+# Personal / non-redistributable avatar & voice media
+avatar/
+web/assets/avatars/dani_*
+scripts/*dani*.py
+
+# Runtime data, logs, browser profiles, MCP cache & generated docs
+data/
+logs/
+browser_profile/
+.playwright-mcp/
+Memoria Gemini/
+projects/
+*.jsonl
+*.log
+
+# Python / Build / Packaging artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.build_venv/
+build/
+dist/
+*.spec.bak
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
