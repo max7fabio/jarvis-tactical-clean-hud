@@ -1904,11 +1904,13 @@ class HudSmokeTest(unittest.TestCase):
         s_h, _, raw_h = self._get("/")
         self.assertEqual(s_h, 200)
         html = raw_h.decode("utf-8")
+        has_custom = (cfg.WEB_DIR / "assets" / "avatars" / "dani_avatar.glb").is_file()
+        expected_voices_lbl = "CENTRAL DE VOZES (13)" if has_custom else "CENTRAL DE VOZES (12)"
         for needle in (
             "onboarding-wizard-modal", "senses-lessons-modal", "applyHudDensity",
             "isOwnVoice", "cv-tempo-slider", "playVoiceSample",
             "cv-folder-input", "pickCloneVoiceFolder", "pickMusicFolder",
-            "checkGithubUpdate", "cm-update-btn", "CENTRAL DE VOZES (13)",
+            "checkGithubUpdate", "cm-update-btn", expected_voices_lbl,
         ):
             self.assertIn(needle, html)
 
